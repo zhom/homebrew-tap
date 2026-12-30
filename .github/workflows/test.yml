@@ -1,0 +1,22 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, macos-15-intel]
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew audit --strict --online zhom/tap/banderole
+      - run: brew install zhom/tap/banderole
+      - run: brew test zhom/tap/banderole
