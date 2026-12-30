@@ -5,23 +5,23 @@ class Banderole < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zhom/banderole/releases/download/v0.4.0/banderole-aarch64-apple-darwin.tar.gz"
-      sha256 "d4f2cc18cab20e7219f71d1ae48e685dbfee3a188c93668ec21f29b55e50c065"
+      url "https://github.com/zhom/banderole/releases/download/v0.5.0/banderole-aarch64-apple-darwin.tar.gz"
+      sha256 "c6858b2cfcec20099dbbfb86f921658ce6f40b69521d8a3c28123e38f7f23737"
     end
     on_intel do
-      url "https://github.com/zhom/banderole/releases/download/v0.4.0/banderole-x86_64-apple-darwin.tar.gz"
-      sha256 "9e7ff5ca9fe0e99a475e6410b7670fa13ad9fd07124a748166347714032c23d6"
+      url "https://github.com/zhom/banderole/releases/download/v0.5.0/banderole-x86_64-apple-darwin.tar.gz"
+      sha256 "08353f18692073ef5e0f3561a01a5044158f7bba4d9bf949a878b9093fe0f145"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zhom/banderole/releases/download/v0.4.0/banderole-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "308bffe27f118feabb56b4fadc8d354b1057ca0c4ae83dcf01eab15a7c3a43d0"
+      url "https://github.com/zhom/banderole/releases/download/v0.5.0/banderole-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe761c1ba44e2870e570a4892c94944d5d976008b0c12c13e8d59937c863ca9b"
     end
     on_intel do
-      url "https://github.com/zhom/banderole/releases/download/v0.4.0/banderole-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "206cbfa1576cd9c4387ca0f81dbfe640c71e8d8935a809b37799d02c5e2d7f7f"
+      url "https://github.com/zhom/banderole/releases/download/v0.5.0/banderole-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2860ffcd9b85e8459dbf5e544012f68298fa8838eae0f325f7d8dfcd901f7f88"
     end
   end
 
