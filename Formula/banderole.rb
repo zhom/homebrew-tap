@@ -1,7 +1,6 @@
 class Banderole < Formula
   desc "Makes one executable from a Node.js project"
   homepage "https://github.com/zhom/banderole"
-  version "0.4.0"
   license "MIT"
 
   on_macos do
